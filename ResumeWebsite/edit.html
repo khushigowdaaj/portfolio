@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit My Details | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="edit.html">
+<header>
+  <nav class="wrap nav">
+    <a class="logo" href="index.html" data-text="name">My Portfolio</a>
+    <button class="toggle" aria-label="Menu">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="btn ghost small" href="edit.html">✎ Edit Details</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<div class="title-band"><p class="script">Make it yours</p><h1>Edit My Details</h1></div>
+<section>
+  <div class="wrap editor">
+    <div class="help">
+      <b>How to publish your details</b>
+      <ol>
+        <li>Fill in the boxes and add photos. A draft is saved in this browser only.</li>
+        <li>Click <b>Download data.js</b>.</li>
+        <li>Replace <code>ResumeWebsite/js/data.js</code> with the downloaded file and upload it to your host. Now everyone sees your details.</li>
+      </ol>
+    </div>
+    <form id="editor" onsubmit="return false"></form>
+    <div class="toolbar">
+      <button class="btn" id="download">⬇ Download data.js</button>
+      <a class="btn ghost" href="index.html">Preview website</a>
+      <label class="btn ghost">Load a data.js<input type="file" id="import" accept=".js" hidden></label>
+      <button class="btn ghost" id="discard">Discard draft</button>
+      <span id="status"></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span class="year"></span> <span data-text="name"></span> · <a href="../StudentRegistration/index.html">Student Registration</a></footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<script src="js/editor.js"></script>
+</body>
+</html>

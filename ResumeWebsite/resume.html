@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="resume.html">
+<header>
+  <nav class="wrap nav">
+    <a class="logo" href="index.html" data-text="name">My Portfolio</a>
+    <button class="toggle" aria-label="Menu">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="btn ghost small" href="edit.html">✎ Edit Details</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<div class="title-band"><p class="script">Get to know my journey</p><h1>Resume</h1></div>
+<section>
+  <div class="wrap resume">
+    <aside class="card">
+      <img id="photo" src="images/profile.jpg" alt="Profile photograph">
+      <h2 data-text="name" style="text-align:center;font-size:1.35rem"></h2>
+      <p data-text="headline" style="text-align:center"></p><br>
+      <p>✉ <span data-text="email"></span><br>☎ <span data-text="phone"></span><br>⚲ <span data-text="location"></span><br>🔗 <span data-text="links"></span></p><br>
+      <h3>Technical Skills</h3><ul class="chips" data-list="skills"></ul><br>
+      <h3>Soft Skills</h3><ul class="chips" data-list="softSkills"></ul><br>
+      <h3>Languages</h3><ul class="chips" data-list="languages"></ul>
+    </aside>
+    <div class="card">
+      <div class="block"><h2>Career Objective</h2><p data-text="objective"></p></div>
+      <div class="block"><h2>Education</h2><div data-entries="education"></div></div>
+      <div class="block"><h2>Projects</h2><div data-entries="projects"></div></div>
+      <div class="block"><h2>Experience</h2><div data-entries="experience"></div></div>
+      <div class="block"><h2>Achievements &amp; Certificates</h2><div data-entries="achievements"></div></div>
+      <button class="btn no-print" id="print">Download as PDF</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span class="year"></span> <span data-text="name"></span> · <a href="../StudentRegistration/index.html">Student Registration</a></footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
